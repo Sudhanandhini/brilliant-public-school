@@ -1,19 +1,20 @@
+import { Link } from 'react-router-dom';
 import { school } from '../data/siteData';
 import Logo from './Logo';
 import Icon from './Icon';
 
 const quick = [
-  { href: '#about', label: 'About' },
-  { href: '#academics', label: 'Academics' },
-  { href: '#facilities', label: 'Facilities' },
-  { href: '#activities', label: 'Activities' },
-  { href: '#gallery', label: 'Gallery' },
-  { href: '#contact', label: 'Contact' }
+  { href: '/about', label: 'About' },
+  { href: '/#academics', label: 'Academics' },
+  { href: '/#facilities', label: 'Facilities' },
+  { href: '/#activities', label: 'Activities' },
+  { href: '/#gallery', label: 'Gallery' },
+  { href: '/help-desk/contact-us', label: 'Contact' }
 ];
 const important = [
-  { href: '#admissions', label: 'Admissions' },
+  { href: '/#admissions', label: 'Admissions' },
   { href: '#', label: 'Privacy Policy' },
-  { href: '#', label: 'Terms & Conditions' }
+  { href: '/help-desk/terms-and-conditions', label: 'Terms & Conditions' }
 ];
 
 export default function Footer() {
@@ -22,13 +23,13 @@ export default function Footer() {
       <div className="container-xl">
         <div className="row g-4 g-lg-5">
           <div className="col-lg-4">
-            <a href="#home" className="brand mb-4">
+            <Link to="/" className="brand mb-4">
               <Logo className="brand-logo" />
               <span className="brand-text">
                 <span className="brand-name text-white">{school.name}</span>
                 <span className="brand-tag">{school.tagline}</span>
               </span>
-            </a>
+            </Link>
             <p className="footer-about">
               Since {school.established}, {school.name} has offered education from Class 1 to Class 10, combining
               academic excellence with strong values and a safe, caring environment.
@@ -42,12 +43,12 @@ export default function Footer() {
 
           <nav className="col-6 col-md-4 col-lg-2" aria-label="Quick links">
             <h2 className="footer-title">Quick Links</h2>
-            <ul className="footer-links">{quick.map((l) => <li key={l.label}><a href={l.href}>{l.label}</a></li>)}</ul>
+            <ul className="footer-links">{quick.map((l) => <li key={l.label}>{l.href.startsWith('/') ? <Link to={l.href}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}</li>)}</ul>
           </nav>
 
           <nav className="col-6 col-md-4 col-lg-2" aria-label="Important links">
             <h2 className="footer-title">Important</h2>
-            <ul className="footer-links">{important.map((l) => <li key={l.label}><a href={l.href}>{l.label}</a></li>)}</ul>
+            <ul className="footer-links">{important.map((l) => <li key={l.label}>{l.href.startsWith('/') ? <Link to={l.href}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}</li>)}</ul>
           </nav>
 
           <div className="col-md-4 col-lg-4">

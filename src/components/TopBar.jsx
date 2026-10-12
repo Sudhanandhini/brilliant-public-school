@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { school } from '../data/siteData';
 import Icon from './Icon';
 
@@ -19,7 +20,7 @@ export default function TopBar() {
           <li className="d-none d-xl-block">
             <span className="topbar-item"><Icon name="pin" size={14} />{school.shortLocation}</span>
           </li>
-          <li><a className="topbar-apply" href="#contact">Apply for Admission</a></li>
+          <li><Link className="topbar-apply" to="/#contact">Apply for Admission</Link></li>
         </ul>
       </div>
     </div>

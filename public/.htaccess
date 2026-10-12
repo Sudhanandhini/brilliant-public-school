@@ -1,6 +1,9 @@
 # ==================================================================
 # Brilliant Public School — Apache config (copied into dist/ by Vite)
-# Works from the domain root or a subfolder: rules use relative paths.
+# Deployed to: public_html/brilliant-public-school/
+# Site URL:    https://sunsysweb.co.in/brilliant-public-school/
+# RewriteBase must match vite.config.js `base`. If the site moves to
+# the domain root, change both to "/".
 # ==================================================================
 
 Options -Indexes
@@ -8,16 +11,21 @@ DirectoryIndex index.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteBase /brilliant-public-school/
 
   # Block hidden files like .env (except .well-known for SSL verification)
   RewriteRule "(^|/)\.(?!well-known)" - [F]
+
+  # Block uploaded archives (e.g. index.zip left over from upload)
+  RewriteRule \.(zip|rar|7z|tar|gz)$ - [F,NC]
 
   # Force HTTPS (comment out if the host has no SSL certificate yet)
   RewriteCond %{HTTPS} off
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-  # Serve real files/folders as-is; send everything else to index.html
+  # Serve real files/folders as-is; send every page URL
+  # (/about/history, /help-desk/contact-us, …) to index.html for React Router
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]

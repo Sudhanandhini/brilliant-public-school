@@ -4,6 +4,14 @@
    (place files in /public/images). Unsplash URLs are auto-resized.
    ================================================================== */
 
+import { aboutPages } from './aboutPages';
+import { studentLifePages } from './studentLife';
+import { admissionPages } from './admission';
+import { academicsPages } from './academicsPages';
+import { galleryPages } from './galleryPages';
+import { syllabusPages } from './syllabusPages';
+import { infrastructurePages } from './infrastructurePages';
+import { helpDeskPages } from './helpDesk';
 import banner from '../banner1.jpg';
 import banner1 from '../banner.jpg';
 import banner2 from '../banner2.jpg';
@@ -28,18 +36,57 @@ export const school = {
   mapEmbed: 'https://maps.google.com/maps?q=Brilliant%20Public%20School%20Hemavathi%20Nagar%20Hassan&z=15&output=embed',
   social: { facebook: '#', instagram: '#', youtube: '#' },
   // POST target for the enquiry form (JSON). Leave empty for demo mode.
-  enquiryEndpoint: ''
+  enquiryEndpoint: '',
+  // POST target for the feedback form (JSON). Leave empty for demo mode.
+  feedbackEndpoint: ''
 };
 
-export const navLinks = [
+/* Main menu (from the website flowchart). `id` is the section the top item
+   scrolls to and is highlighted for; `spy` lists extra sections that also
+   highlight it. Sub-items point at the closest existing section until their
+   own pages are built — change `href` once they exist. */
+const sub = (label, href) => ({ label, href });
+
+export const navMenu = [
   { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About' },
-  { id: 'academics', label: 'Academics' },
-  { id: 'facilities', label: 'Facilities' },
-  { id: 'activities', label: 'Activities' },
-  { id: 'achievements', label: 'Achievements' },
-  { id: 'gallery', label: 'Gallery' },
-  { id: 'contact', label: 'Contact' }
+  {
+    id: 'about', href: '/about/history', label: 'About Us', spy: ['principal'],
+    children: aboutPages.map((p) => sub(p.label, p.path))
+  },
+  {
+    id: 'activities', href: '/student-life', label: 'Students Life',
+    children: studentLifePages.map((p) => sub(p.label, p.path))
+  },
+  {
+    id: 'admissions', href: '/admission', label: 'Admission',
+    children: admissionPages.map((p) => sub(p.label, p.path))
+  },
+  {
+    id: 'academics', href: '/academics', label: 'Academics',
+    children: academicsPages.map((p) => sub(p.label, p.path))
+  },
+  {
+    id: 'gallery', href: '/gallery', label: 'Gallery',
+    children: galleryPages.map((p) => sub(p.label, p.path))
+  },
+  {
+    id: 'syllabus', href: '/syllabus', label: 'Syllabus',
+    children: syllabusPages.map((p) => sub(p.label, p.path))
+  },
+  {
+    id: 'facilities', href: '/infrastructure', label: 'Infrastructure',
+    children: infrastructurePages.map((p) => sub(p.label, p.path))
+  },
+ 
+  { id: 'notice-board', href: '#activities', label: 'Notice Board' },
+  {
+    id: 'profile', href: '#about', label: 'Profile',
+    children: [sub('Mandatory Disclosure', '#about')]
+  },
+   {
+    id: 'contact', href: '/help-desk', label: 'Help Desk',
+    children: helpDeskPages.map((p) => sub(p.label, p.path))
+  },
 ];
 
 export const images = {
@@ -100,11 +147,11 @@ export const features = [
 ];
 
 export const steps = [
-  { n: '01', title: 'Discover', text: 'Children explore questions that spark genuine curiosity.' },
-  { n: '02', title: 'Learn', text: 'Clear teaching builds deep understanding of core concepts.' },
-  { n: '03', title: 'Explore', text: 'Labs, projects and field visits connect ideas to the real world.' },
-  { n: '04', title: 'Create', text: 'Students express learning through writing, art and innovation.' },
-  { n: '05', title: 'Lead', text: 'Responsibility and service shape confident young leaders.' }
+  { n: '01', icon: 'compass', title: 'Discover', text: 'Children explore questions that spark genuine curiosity.' },
+  { n: '02', icon: 'book', title: 'Learn', text: 'Clear teaching builds deep understanding of core concepts.' },
+  { n: '03', icon: 'flask', title: 'Explore', text: 'Labs, projects and field visits connect ideas to the real world.' },
+  { n: '04', icon: 'palette', title: 'Create', text: 'Students express learning through writing, art and innovation.' },
+  { n: '05', icon: 'trophy', title: 'Lead', text: 'Responsibility and service shape confident young leaders.' }
 ];
 
 export const facilities = [

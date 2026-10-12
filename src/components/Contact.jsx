@@ -16,7 +16,7 @@ function validate(v) {
   return e;
 }
 
-function Field({ id, label, required, error, children }) {
+export function Field({ id, label, required, error, children }) {
   return (
     <div className="field">
       <label htmlFor={id}>{label}{required && <span className="req" aria-hidden="true"> *</span>}</label>
