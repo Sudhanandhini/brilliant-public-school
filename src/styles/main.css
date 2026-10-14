@@ -407,7 +407,7 @@ a.topbar-item:hover { color: var(--gold); }
   border: 1px solid rgba(247, 148, 29, .55); border-radius: 50%; color: var(--gold);
   transition: background-color .4s, color .4s;
 }
-.feature:hover .feature-icon, .achieve-card:hover .feature-icon { background: var(--gold); color: var(--navy-deep); }
+.feature:hover .feature-icon, .achieve-card:hover .feature-icon { background-color: var(--gold); color: var(--navy-deep); }
 .feature h3 { color: #fff; font-size: 1.35rem; margin-bottom: .7rem; }
 .feature p { margin: 0; color: rgba(255, 255, 255, .7); font-size: 18px; }
 
@@ -1217,3 +1217,52 @@ textarea.input { min-height: 140px; resize: vertical; }
 .step-ring { inset: -10px; border: 0; border-radius: 0; background: var(--shield-dash) 0 0 / 100% 100% no-repeat; animation: shieldBreathe 4s ease-in-out infinite; }
 @keyframes shieldBreathe { 50% { transform: scale(1.06); opacity: .55; } }
 @media (prefers-reduced-motion: reduce) { .step-ring { animation: none; } }
+
+/* ---------- Why choose us: card design & motion ---------- */
+.feature { position: relative; overflow: hidden; isolation: isolate; }
+/* gold accent line that grows across the top on hover */
+.feature::before {
+  content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--gold);
+  transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease);
+}
+/* soft glow from the icon corner on hover */
+.feature::after {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(circle at 20% 18%, rgba(247, 148, 29, .16), transparent 55%);
+  opacity: 0; transition: opacity .6s var(--ease);
+}
+.feature:hover::before { transform: scaleX(1); }
+.feature:hover::after { opacity: 1; }
+.feature:hover { background-color: rgba(255, 255, 255, .03); }
+
+/* large outlined index number */
+.feature-num {
+  position: absolute; top: 1.1rem; right: 1.5rem; z-index: -1;
+  font-family: var(--ff-head); font-size: 4.2rem; font-weight: 600; line-height: 1;
+  color: transparent; -webkit-text-stroke: 1px rgba(255, 255, 255, .14);
+  transition: -webkit-text-stroke-color .5s, transform .6s var(--ease);
+}
+.feature:hover .feature-num { -webkit-text-stroke-color: rgba(247, 148, 29, .6); transform: translateY(-4px); }
+
+/* icon: pops in with the card, a light sweep every few seconds, tilt + fill on hover */
+.feature .feature-icon { position: relative; overflow: hidden; transition: background-color .4s, color .4s, transform .5s var(--ease); }
+.feature .feature-icon .icon { transition: transform .5s var(--ease); }
+.feature.is-visible .feature-icon { animation: featurePop .8s cubic-bezier(.34, 1.56, .64, 1) backwards; animation-delay: calc(var(--d) + .25s); }
+.feature .feature-icon::after {
+  content: ''; position: absolute; top: 0; bottom: 0; left: -60%; width: 45%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .35), transparent);
+  transform: skewX(-18deg); animation: featureShine 6s ease-in-out infinite; animation-delay: calc(var(--i, 0) * .7s + 1.5s);
+}
+.feature:hover .feature-icon { transform: translateY(-4px); }
+.feature:hover .feature-icon .icon { transform: scale(1.15) rotate(-8deg); }
+.feature h3 { transition: color .4s, transform .5s var(--ease); }
+.feature:hover h3 { color: var(--gold-light); transform: translateX(4px); }
+.feature p { transition: color .4s; }
+.feature:hover p { color: rgba(255, 255, 255, .85); }
+@keyframes featurePop { from { opacity: 0; transform: scale(.4) translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes featureShine { 0%, 70% { left: -60%; } 100% { left: 130%; } }
+@media (prefers-reduced-motion: reduce) {
+  .feature .feature-icon, .feature .feature-icon::after { animation: none !important; }
+  .feature::before, .feature-num, .feature h3, .feature .feature-icon { transition: none; }
+}
+@media (max-width: 991.98px) { .feature-num { font-size: 3.2rem; } }

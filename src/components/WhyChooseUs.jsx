@@ -16,7 +16,8 @@ export default function WhyChooseUs() {
         />
         <div className="feature-grid">
           {features.map((f, i) => (
-            <article className="feature reveal" key={f.title} style={{ '--d': `${(i % 3) * 100}ms` }}>
+            <article className="feature reveal" key={f.title} style={{ '--d': `${(i % 3) * 100}ms`, '--i': i }}>
+              <span className="feature-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               <span className="feature-icon"><Icon name={f.icon} size={24} strokeWidth={1.3} /></span>
               <h3>{f.title}</h3>
               <p>{f.text}</p>
