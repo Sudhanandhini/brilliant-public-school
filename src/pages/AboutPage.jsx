@@ -11,7 +11,7 @@ import Img from '../components/Img';
 import Icon from '../components/Icon';
 
 export default function AboutPage() {
-  const years = new Date().getFullYear() - school.established;
+  const years = school.years;
   useReveal();
   useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }); }, []);
 

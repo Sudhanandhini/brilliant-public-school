@@ -419,7 +419,7 @@ a.topbar-item:hover { color: var(--gold); }
 .plaque-name { font-family: var(--ff-head); font-size: 1.2rem; color: var(--navy); }
 .plaque-role { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); margin-top: .2rem; }
 .quote-mark { display: block; height: 3.2rem; font-family: var(--ff-head); font-size: 7rem; line-height: 1; color: var(--gold); }
-.principal-copy p { color: var(--muted); max-width: 64ch; }
+.principal-copy p { color: var(--muted);  }
 .dropcap::first-letter {
   float: left; padding: .3rem .65rem 0 0;
   font-family: var(--ff-head); font-size: 3.7rem; line-height: .85; color: var(--navy);

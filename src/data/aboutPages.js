@@ -10,7 +10,7 @@ export const aboutPages = [
   { path: '/about/vision', label: 'Vision', title: 'Our Vision' },
   { path: '/about/mission', label: 'Mission', title: 'Our Mission' },
   { path: '/about/principal-desk', label: 'Principal Desk', title: "From the Principal's Desk" },
-  { path: '/about/management-message', label: 'Chairman / President / Management Message', title: 'Management Message' },
+  { path: '/about/management-message', label: 'Secretary / President / Management Message', title: 'Management Message' },
   { path: '/about/state-syllabus', label: 'State Syllabus', title: 'State Syllabus' },
   { path: '/about/facilities', label: 'Facilities', title: 'Facilities' },
   { path: '/about/achievements', label: 'Achievements', title: 'Achievements' },
@@ -52,7 +52,7 @@ export const mission = {
 
 export const management = {
   name: 'Dr. Anil Kumar',
-  role: 'Chairman',
+  role: 'Secretary',
   qualification: 'M.Sc., M.Ed., Ph.D.',
   heading: 'Building a School the Community Can Be Proud Of',
   paragraphs: [
@@ -67,9 +67,9 @@ export const syllabus = {
   intro: 'We follow the syllabus prescribed by the Department of School Education, Government of Karnataka, enriched with activity-based learning, regular assessment and focused board-examination preparation.',
   languages: ['Kannada', 'English', 'Hindi'],
   stages: [
-    { title: 'Primary', classes: 'Classes 1 – 5', subjects: ['Kannada', 'English', 'Hindi (from Class 3)', 'Mathematics', 'Environmental Studies', 'Computer Basics', 'Art & Craft'] },
+    { title: 'Primary', classes: 'Classes 1 – 5', subjects: ['Kannada', 'English', 'Hindi (from Class 1)', 'Mathematics', 'Environmental Studies', 'Computer Basics', 'Art and craft - G K'] },
     { title: 'Middle', classes: 'Classes 6 – 8', subjects: ['Kannada', 'English', 'Hindi', 'Mathematics', 'Science', 'Social Science', 'Computer Science'] },
-    { title: 'Secondary', classes: 'Classes 9 – 10', subjects: ['First Language', 'Second Language', 'Third Language', 'Mathematics', 'Science', 'Social Science'] }
+    { title: 'Secondary', classes: 'Classes 9 – 10', subjects: ['First Language (Kannada)', 'Second language (English)', 'Third Language (Hindi)', 'Mathematics', 'Science', 'Social Science'] }
   ],
   assessment: [
     { icon: 'clock', title: 'Formative Assessments', text: 'Regular class tests, projects and activities through the year.' },

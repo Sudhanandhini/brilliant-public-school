@@ -5,7 +5,7 @@ import { initialsOf } from '../../components/StaffGrid';
 
 export default function ManagementMessagePage() {
   return (
-    <AboutLayout eyebrow="Chairman / President / Management" intro="A word from the people who guide our school.">
+    <AboutLayout eyebrow="Secretary / President / Management" intro="A word from the people who guide our school.">
       <article className="message-card reveal">
         <header className="message-head">
           <span className="avatar-initials" aria-hidden="true">{initialsOf(management.name)}</span>

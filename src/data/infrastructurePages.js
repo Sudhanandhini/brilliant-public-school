@@ -4,8 +4,6 @@
    replace them with the school's actual details and own photos.
    ================================================================== */
 
-import banner1 from '../banner.jpg';
-
 const U = (id) => `https://images.unsplash.com/photo-${id}`;
 
 export const infrastructurePages = [
@@ -102,7 +100,7 @@ export const infrastructure = {
   '/infrastructure/counselling': {
     icon: 'message',
     intro: 'A safe space where students can talk, be heard and get guidance.',
-    image: { src: banner1, alt: 'Students working together in class' },
+    image: { src: U('1529390079861-591de354faf5'), alt: 'Students talking together' },
     text: 'Our counselling desk supports students with academic stress, emotional wellbeing, peer relationships and career choices. Conversations are confidential and parents are involved wherever helpful.',
     stats: [{ value: '1 : 1', label: 'Personal sessions' }, { value: '100%', label: 'Confidential' }, { value: 'Class 8+', label: 'Career guidance' }],
     features: [

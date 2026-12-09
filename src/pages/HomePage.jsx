@@ -24,9 +24,13 @@ export default function HomePage() {
   useReveal();
   const { hash, key } = useLocation();
 
-  // Menu links from other pages land on '/#section': scroll to it once rendered
+  // Menu links from other pages land on '/#section': scroll to it once rendered.
+  // A plain '/' (the Home link) goes back to the top.
   useEffect(() => {
-    if (!hash) return;
+    if (!hash) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
     document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
   }, [hash, key]);
 
@@ -41,7 +45,7 @@ export default function HomePage() {
         <About />
         <Academics />
         <WhyChooseUs />
-        <PrincipalMessage />
+        {/* <PrincipalMessage /> */}
         <LearningApproach />
         <Facilities />
         <Activities />

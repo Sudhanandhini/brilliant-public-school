@@ -6,7 +6,7 @@ export default function PrincipalDeskPage() {
   return (
     <AboutLayout intro="A message to our students, parents and well-wishers.">
       <div className="row g-4 g-lg-5">
-        <div className="col-md-5">
+        {/* <div className="col-md-5">
           <figure className="principal-frame reveal">
             <div className="img-wrap">
               <Img src={images.principal.src} alt={images.principal.alt} maxW={800} sizes="(min-width: 992px) 30vw, 90vw" />
@@ -16,8 +16,8 @@ export default function PrincipalDeskPage() {
               <span className="plaque-role">{principal.title} · {principal.qualification}</span>
             </figcaption>
           </figure>
-        </div>
-        <div className="col-md-7">
+        </div> */}
+        <div className="col-md-12">
           <div className="principal-copy">
             <span className="quote-mark reveal" aria-hidden="true">“</span>
             <h2 className="section-title reveal">Every Child Has the Potential to Make a Difference</h2>

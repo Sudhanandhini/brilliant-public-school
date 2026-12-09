@@ -5,13 +5,6 @@
    `cat` is the event/category shown as a filter on the page.
    ================================================================== */
 
-import banner from '../banner1.jpg';
-import banner1 from '../banner.jpg';
-import banner2 from '../banner2.jpg';
-import class1 from '../class1.webp';
-import class2 from '../class2.jpg';
-import high from '../high.jpg';
-
 const U = (id) => `https://images.unsplash.com/photo-${id}`;
 
 export const galleryPages = [
@@ -23,16 +16,16 @@ export const galleryPages = [
 
 export const albums = {
   '/gallery/nursery': [
-    { src: class2, alt: 'Children building with colourful blocks', cat: 'Classroom' },
-    { src: high, alt: 'Children enjoying a craft activity', cat: 'Activities' },
-    { src: banner2, alt: 'Little ones at an art session', cat: 'Activities' },
+    { src: U('1587654780291-39c9404d746b'), alt: 'Children building with colourful blocks', cat: 'Classroom' },
+    { src: U('1513364776144-60967b0f800f'), alt: 'Children enjoying a craft activity', cat: 'Activities' },
+    { src: U('1503454537195-1dcabb73ffb9'), alt: 'Little ones at an art session', cat: 'Activities' },
     { src: U('1503454537195-1dcabb73ffb9'), alt: 'Young children playing together', cat: 'Play Time' },
     { src: U('1587654780291-39c9404d746b'), alt: 'Colourful toys and learning materials', cat: 'Classroom' },
     { src: U('1533227268428-f9ed0900fb3b'), alt: 'Festival celebration', cat: 'Celebrations' }
   ],
   '/gallery/primary': [
-    { src: banner, alt: 'Primary students smiling in class', cat: 'Classroom' },
-    { src: banner1, alt: 'Students working together in class', cat: 'Classroom' },
+    { src: U('1503676260728-1c00da094a0b'), alt: 'Primary students smiling in class', cat: 'Classroom' },
+    { src: U('1509062522246-3755977927d7'), alt: 'Students working together in class', cat: 'Classroom' },
     { src: U('1497633762265-9d179a990aa6'), alt: 'Reading time in the library', cat: 'Library' },
     { src: U('1513364776144-60967b0f800f'), alt: 'Painting and art supplies', cat: 'Activities' },
     { src: U('1574629810360-7efbbe195018'), alt: 'Students playing football', cat: 'Sports' },
@@ -47,7 +40,7 @@ export const albums = {
     { src: U('1503095396549-807759245b35'), alt: 'Theatre performance on stage', cat: 'Events' }
   ],
   '/gallery/secondary': [
-    { src: class1, alt: 'Secondary students studying together', cat: 'Classroom' },
+    { src: U('1427504494785-3a9ca7044f45'), alt: 'Secondary students studying together', cat: 'Classroom' },
     { src: U('1571260899304-425eee4c7efc'), alt: 'Group study session', cat: 'Classroom' },
     { src: U('1524178232363-1fb2b075b655'), alt: 'Seminar in the school hall', cat: 'Events' },
     { src: U('1531415074968-036ba1b575da'), alt: 'Cricket on the school ground', cat: 'Sports' },

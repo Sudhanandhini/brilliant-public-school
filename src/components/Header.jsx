@@ -11,7 +11,7 @@ const hrefOf = (item) => toPath(item.href || `#${item.id}`);
 const isActive = (item, active) => item.id === active || (item.spy || []).includes(active);
 // On inner pages, highlight the top item that owns the current route.
 const routeOwner = (pathname) =>
-  navMenu.find((l) => [l.href, ...(l.children || []).map((c) => c.href)].some((h) => h && h.startsWith('/') && pathname.startsWith(h)))?.id;
+  navMenu.find((l) => [l.href, ...(l.children || []).map((c) => c.href)].some((h) => h && h !== '/' && h.startsWith('/') && pathname.startsWith(h)))?.id;
 
 export default function Header() {
   const compact = useScrolled(60);

@@ -14,7 +14,7 @@ export default function InfrastructurePage() {
   if (!f) return null;
 
   return (
-    <InnerLayout section={section} intro={f.intro} bannerImage={f.image}>
+    <InnerLayout section={section} intro={f.intro}>
       <div className="row align-items-center g-4 g-lg-5 mb-5">
         <div className="col-md-6">
           <div className="inner-figure img-wrap reveal">

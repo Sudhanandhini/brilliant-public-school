@@ -4,7 +4,7 @@ import Icon from '../../components/Icon';
 
 export default function StateSyllabusPage() {
   return (
-    <AboutLayout eyebrow={syllabus.board} intro="Curriculum, subjects and assessment from Class 1 to Class 10.">
+    <AboutLayout eyebrow={syllabus.board} intro="Curriculum, subjects and assessment from Pre KG to Class 10.">
       <p className="lead-serif reveal">{syllabus.intro}</p>
       <p className="reveal"><strong>Languages offered:</strong> {syllabus.languages.join(', ')}</p>
 

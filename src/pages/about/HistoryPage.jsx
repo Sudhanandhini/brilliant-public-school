@@ -1,11 +1,11 @@
 import { school } from '../../data/siteData';
-import historyPhoto from '../../school.jpg';
+const historyPhoto = 'https://images.unsplash.com/photo-1427504494785-3a9ca7044f45';
 import { milestones } from '../../data/aboutPages';
 import AboutLayout from '../../components/AboutLayout';
 import Img from '../../components/Img';
 
 export default function HistoryPage() {
-  const years = new Date().getFullYear() - school.established;
+  const years = school.years;
 
   return (
     <AboutLayout intro={`More than ${years} years of shaping confident learners and responsible citizens.`}>
@@ -23,7 +23,7 @@ export default function HistoryPage() {
         </div>
         <div className="col-md-6">
           <div className="inner-figure img-wrap reveal">
-            <Img src={historyPhoto} alt="Young student thinking while writing in class" sizes="(min-width: 992px) 35vw, 100vw" />
+            <Img src={historyPhoto} alt="Students studying in class" sizes="(min-width: 992px) 35vw, 100vw" />
           </div>
         </div>
       </div>

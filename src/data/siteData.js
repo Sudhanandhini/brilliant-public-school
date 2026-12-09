@@ -12,20 +12,20 @@ import { galleryPages } from './galleryPages';
 import { syllabusPages } from './syllabusPages';
 import { infrastructurePages } from './infrastructurePages';
 import { helpDeskPages } from './helpDesk';
-import banner from '../banner1.jpg';
-import banner1 from '../banner.jpg';
-import banner2 from '../banner2.jpg';
-import class1 from '../class1.webp';
-import class2 from '../class2.jpg';
-import person from '../person.jpg';
-import class4 from '../high.jpg';
+import { bannerPhotos } from './bannerImages';
+import kidsWriting from '../images/719858120-30d5fee4-0341-441e-afe5-3069dcd79a7c.jpeg';
+import studentsAtTable from '../images/719867381-df27ae57-6cf9-417a-9894-7ef22b054e7e.jpeg';
+import studentsGroup from '../images/719858119-6326adaa-67ce-444a-b8a6-6c3fabbcc9e1.jpeg';
+import classroom from '../images/719858122-0b83dd9c-a2eb-47be-92cc-e1aec47e5686.jpeg';
+import kidsBlocks from '../images/719858123-72dcb0c7-75f1-43a2-9487-b49c18c6f74a.jpeg';
 
 const U = (id) => `https://images.unsplash.com/photo-${id}`;
 
 export const school = {
   name: 'Brilliant Public School',
   tagline: 'Learn • Lead • Inspire',
-  established: 2002, // update to the actual founding year
+  established: 2002, // founding year
+  years: 24, // years of service shown across the site ("24+ Years")
   session: '2026–27',
   phone: '+91 94482 20421',
   phoneHref: 'tel:+919448220421',
@@ -48,7 +48,7 @@ export const school = {
 const sub = (label, href) => ({ label, href });
 
 export const navMenu = [
-  { id: 'home', label: 'Home' },
+  { id: 'home', href: '/', label: 'Home' },
   {
     id: 'about', href: '/about/history', label: 'About Us', spy: ['principal'],
     children: aboutPages.map((p) => sub(p.label, p.path))
@@ -90,23 +90,20 @@ export const navMenu = [
 ];
 
 export const images = {
-  heroSlides: [
-    { src: banner, alt: 'Smiling students at their desks in a classroom' },
-    { src: class2, alt: 'Young children building with colourful blocks' },
-    { src: class4, alt: 'Children enjoying a craft activity in class' }
-  ],
+  // Home-page hero slider: every photo in src/images (see bannerImages.js)
+  heroSlides: bannerPhotos.map((src) => ({ src, alt: 'Students of Brilliant Public School' })),
   aboutSlides: [
-    { src: banner1, alt: 'Students working together in class' },
-    { src: U('1580582932707-520aed937b7b'), alt: 'Bright, well-equipped classroom' },
-    { src: U('1497633762265-9d179a990aa6'), alt: 'Books in the library' }
+    { src: classroom, alt: 'Bright, colourful classroom with rows of desks' },
+    { src: kidsBlocks, alt: 'Young children building with colourful blocks' },
+    { src: studentsAtTable, alt: 'Students reading together in class' }
   ],
-  principal: { src: person, alt: 'Portrait of the principal' },
-  admissions: { src: banner2, alt: 'Children enjoying a craft activity in class' }
+  principal: { src: '', alt: 'Portrait of the principal' },
+  admissions: { src: U('1503454537195-1dcabb73ffb9'), alt: 'Young children playing together' }
 };
 
 export const principal = {
   name: 'Dr. Anil Kumar',
-  title: 'Chairman',
+  title: 'Secretary',
   qualification: 'M.Sc., M.Ed., Ph.D.'
 };
 
@@ -114,10 +111,10 @@ export const academics = [
   {
     roman: 'I',
     title: 'Primary School',
-    classes: 'Classes 1 – 5',
+    classes: 'Nursery –  Classes 5',
     intro: 'A warm, structured start where children build confident foundations in language, numbers and curiosity.',
     points: ['Strong foundations', 'Curiosity-led inquiry', 'Reading & communication', 'Creative learning', 'Social development'],
-    image: { src: banner, alt: 'Primary school children smiling together' }
+    image: { src: kidsWriting, alt: 'Primary children colouring in their workbooks' }
   },
   {
     roman: 'II',
@@ -125,7 +122,7 @@ export const academics = [
     classes: 'Classes 6 – 8',
     intro: 'Concepts deepen. Students learn to question, reason and apply ideas through hands-on work.',
     points: ['Concept-based learning', 'Critical thinking', 'Technology integration', 'Practical learning', 'Confidence building'],
-    image: { src: class2, alt: 'Middle school students raising hands in class' }
+    image: { src: studentsAtTable, alt: 'Students in school uniform reading together at a table' }
   },
   {
     roman: 'III',
@@ -133,7 +130,7 @@ export const academics = [
     classes: 'Classes 9 – 10',
     intro: 'Focused preparation for board examinations alongside guidance for the choices that follow.',
     points: ['Board examination preparation', 'Subject mastery', 'Career awareness', 'Problem solving', 'Competitive readiness'],
-    image: { src: class1, alt: 'Secondary students studying together' }
+    image: { src: studentsGroup, alt: 'Group of students in school uniform holding their books' }
   }
 ];
 
@@ -197,7 +194,7 @@ export const activities = [
 ];
 
 export const stats = [
-  { end: new Date().getFullYear() - school.established, suffix: '+', label: 'Years of Educational Excellence' },
+  { end: school.years, suffix: '+', label: 'Years of Educational Excellence' },
   { end: 1000, suffix: '+', label: 'Students' },
   { end: 50, suffix: '+', label: 'Experienced Educators' },
   { end: 95, suffix: '%+', label: 'Academic Achievement' }

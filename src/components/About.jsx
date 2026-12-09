@@ -8,7 +8,7 @@ const pillars = ['Academic excellence', 'Discipline', 'Creativity', 'Confidence'
 const DELAY = 5000;
 
 export default function About() {
-  const years = new Date().getFullYear() - school.established;
+  const years = school.years;
   const slides = images.aboutSlides;
   const { index, setIndex } = useAutoSlide(slides.length, DELAY);
 
@@ -56,9 +56,9 @@ export default function About() {
               </ul>
 
               <a href="#principal" className="signature-card reveal">
-                <span className="signature-avatar">
+                {/* <span className="signature-avatar">
                   <Img src={images.principal.src} alt="" maxW={480} sizes="64px" />
-                </span>
+                </span> */}
                 <span>
                   <span className="signature-label">Principal's Message</span>
                   <span className="signature-name">{principal.name}</span>
