@@ -19,10 +19,10 @@ export const aboutPages = [
 ];
 
 export const milestones = [
-  { year: '1998', title: 'Foundation', text: 'Brilliant Public School began with a simple vision: to provide quality education rooted in values, discipline and care.' },
+  { year: '2002', title: 'Foundation', text: 'Brilliant Public School began with a simple vision: to provide quality education rooted in values, discipline and care.' },
   { year: '2005', title: 'Academic Growth', text: 'The school expanded its academic offerings and strengthened teaching methods to support deeper learning and confidence.' },
-  { year: '2012', title: 'Campus Development', text: 'New classrooms, labs and learner-friendly spaces were introduced to support holistic development.' },
-  { year: '2020', title: 'Digital Learning', text: 'Technology-enabled teaching and blended learning created new opportunities for interactive, future-ready education.' },
+  { year: '2007', title: 'Campus Development', text: 'New classrooms, labs and learner-friendly spaces were introduced to support holistic development.' },
+  { year: '2012', title: 'Digital Learning', text: 'Technology-enabled teaching and blended learning created new opportunities for interactive, future-ready education.' },
   { year: '2026', title: 'Today', text: 'The school continues to grow as a trusted learning community built around character, achievement and care.' }
 ];
 

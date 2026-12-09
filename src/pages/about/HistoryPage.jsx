@@ -1,4 +1,5 @@
-import { school, images } from '../../data/siteData';
+import { school } from '../../data/siteData';
+import historyPhoto from '../../school.jpg';
 import { milestones } from '../../data/aboutPages';
 import AboutLayout from '../../components/AboutLayout';
 import Img from '../../components/Img';
@@ -22,7 +23,7 @@ export default function HistoryPage() {
         </div>
         <div className="col-md-6">
           <div className="inner-figure img-wrap reveal">
-            <Img src={images.aboutSlides[0].src} alt={images.aboutSlides[0].alt} sizes="(min-width: 992px) 35vw, 100vw" />
+            <Img src={historyPhoto} alt="Young student thinking while writing in class" sizes="(min-width: 992px) 35vw, 100vw" />
           </div>
         </div>
       </div>

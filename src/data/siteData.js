@@ -25,7 +25,7 @@ const U = (id) => `https://images.unsplash.com/photo-${id}`;
 export const school = {
   name: 'Brilliant Public School',
   tagline: 'Learn • Lead • Inspire',
-  established: 1998, // update to the actual founding year
+  established: 2002, // update to the actual founding year
   session: '2026–27',
   phone: '+91 94482 20421',
   phoneHref: 'tel:+919448220421',
