@@ -20,6 +20,7 @@ import classroom from '../images/719858122-0b83dd9c-a2eb-47be-92cc-e1aec47e5686.
 import kidsBlocks from '../images/719858123-72dcb0c7-75f1-43a2-9487-b49c18c6f74a.jpeg';
 import scienceLabPhoto from '../images/736925199-046f35ad-0661-4fd6-b368-50b5f26cfec3.jpeg';
 import sportsPhoto from '../images/736926110-951918d6-9f5d-41ac-9263-53fb0143d26a.jpeg';
+import subBanner from '../images/sub-banner.jpeg';
 import computerLabPhoto from '../images/736926701-edfd653d-24d8-4ff8-96a3-fcfd4dceabc3.jpeg';
 
 const U = (id) => `https://images.unsplash.com/photo-${id}`;
@@ -171,7 +172,7 @@ export const activities = [
     icon: 'activity',
     summary: 'Coached training that builds fitness, discipline and team spirit.',
     items: ['Football', 'Cricket', 'Athletics', 'Basketball', 'Chess', 'Table tennis', 'Yoga'],
-    image: { src: U('1574629810360-7efbbe195018'), alt: 'Students playing football' }
+    image: { src: sportsPhoto, alt: 'Students playing football on the school ground' }
   },
   {
     title: 'Arts & Culture',
@@ -192,7 +193,7 @@ export const activities = [
     icon: 'users',
     summary: 'The habits that matter long after school: speaking, collaborating and taking responsibility.',
     items: ['Communication', 'Teamwork', 'Leadership', 'Responsibility', 'Confidence'],
-    image: { src: U('1529156069898-49953e39b3ac'), alt: 'Group of students together' }
+    image: { src: subBanner, alt: 'Students sitting together, arms around each other' }
   }
 ];
 

@@ -14,9 +14,6 @@ export default function TopBar() {
           <li className="d-none d-sm-block">
             <a className="topbar-item" href={school.phoneHref}><Icon name="phone" size={14} />{school.phone}</a>
           </li>
-          <li className="d-none d-lg-block">
-            <a className="topbar-item" href={`mailto:${school.email}`}><Icon name="mail" size={14} />{school.email}</a>
-          </li>
           <li className="d-none d-xl-block">
             <span className="topbar-item"><Icon name="pin" size={14} />{school.shortLocation}</span>
           </li>

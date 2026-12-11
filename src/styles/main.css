@@ -955,7 +955,7 @@ textarea.input { min-height: 140px; resize: vertical; }
 /* Background photo: slow zoom-and-pan ("Ken Burns") under a brand-blue overlay */
 .page-banner-bg { position: absolute; inset: 0; z-index: -2; }
 .page-banner-bg img, .page-banner-bg .img-fallback {
-  width: 100%; height: 100%; object-fit: cover;
+  width: 100%; height: 100%; object-fit: cover; object-position: center 62%;
   animation: banner-pan 24s ease-in-out infinite alternate, banner-in 1.4s var(--ease) both;
 }
 .page-banner::before {
