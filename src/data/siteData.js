@@ -18,6 +18,9 @@ import studentsAtTable from '../images/719867381-df27ae57-6cf9-417a-9894-7ef22b0
 import studentsGroup from '../images/719858119-6326adaa-67ce-444a-b8a6-6c3fabbcc9e1.jpeg';
 import classroom from '../images/719858122-0b83dd9c-a2eb-47be-92cc-e1aec47e5686.jpeg';
 import kidsBlocks from '../images/719858123-72dcb0c7-75f1-43a2-9487-b49c18c6f74a.jpeg';
+import scienceLabPhoto from '../images/736925199-046f35ad-0661-4fd6-b368-50b5f26cfec3.jpeg';
+import sportsPhoto from '../images/736926110-951918d6-9f5d-41ac-9263-53fb0143d26a.jpeg';
+import computerLabPhoto from '../images/736926701-edfd653d-24d8-4ff8-96a3-fcfd4dceabc3.jpeg';
 
 const U = (id) => `https://images.unsplash.com/photo-${id}`;
 
@@ -32,7 +35,7 @@ export const school = {
   email: 'brilliantpublicschool@gmail.com',
   address: 'Near Ring Road, Hemavathi Nagar, Last Stage, Hassan – 573201',
   shortLocation: 'Hemavathi Nagar, Hassan',
-  hours: ['Monday – Friday: 8:30 AM – 4:30 PM', 'Saturday: 9:00 AM – 1:00 PM'],
+  hours: ['Monday – Friday: 8:45 AM – 5:00 PM'],
   mapEmbed: 'https://maps.google.com/maps?q=Brilliant%20Public%20School%20Hemavathi%20Nagar%20Hassan&z=15&output=embed',
   social: { facebook: '#', instagram: '#', youtube: '#' },
   // POST target for the enquiry form (JSON). Leave empty for demo mode.
@@ -152,11 +155,11 @@ export const steps = [
 ];
 
 export const facilities = [
-  { title: 'Smart Classrooms', icon: 'monitor', text: 'Interactive panels and digital resources in every classroom.', image: { src: U('1580582932707-520aed937b7b'), alt: 'Smart classroom' } },
-  { title: 'Science Laboratories', icon: 'flask', text: 'Separate physics, chemistry and biology labs for hands-on experiments.', image: { src: U('1532094349884-543bc11b234d'), alt: 'Science laboratory' } },
-  { title: 'Computer Lab', icon: 'laptop', text: 'Modern systems for coding, digital literacy and research.', image: { src: U('1517694712202-14dd9538aa97'), alt: 'Computer lab' } },
+  { title: 'Smart Classrooms', icon: 'monitor', text: 'Interactive panels and digital resources in every classroom.', image: { src: classroom, alt: 'A bright classroom at the school' } },
+  { title: 'Science Laboratories', icon: 'flask', text: 'Separate physics, chemistry and biology labs for hands-on experiments.', image: { src: scienceLabPhoto, alt: 'The school science laboratory' } },
+  { title: 'Computer Lab', icon: 'laptop', text: 'Modern systems for coding, digital literacy and research.', image: { src: computerLabPhoto, alt: 'The school computer lab' } },
   { title: 'Library', icon: 'book', text: 'Over 12,000 books, periodicals and a quiet reading hall.', image: { src: U('1481627834876-b7833e8f5570'), alt: 'School library shelves' } },
-  { title: 'Sports Ground', icon: 'trophy', text: 'Football field, cricket pitch, athletics track and courts.', image: { src: U('1461896836934-ffe607ba8211'), alt: 'Sports ground and running track' } },
+  { title: 'Sports Ground', icon: 'trophy', text: 'Football field, cricket pitch, athletics track and courts.', image: { src: sportsPhoto, alt: 'Students playing football on the school ground' } },
   { title: 'Auditorium', icon: 'mic', text: 'A 600-seat hall for assemblies, performances and events.', image: { src: U('1507676184212-d03ab07a01bf'), alt: 'School auditorium' } },
   { title: 'Transportation', icon: 'bus', text: 'GPS-tracked buses with attendants covering major routes.', image: { src: U('1544620347-c4fd4a3d5957'), alt: 'School bus' } },
   { title: 'Safe Campus', icon: 'shield', text: 'Secure perimeter, CCTV, visitor management and medical care.', image: { src: U('1541339907198-e08756dedf3f'), alt: 'School campus building' } }
@@ -244,16 +247,16 @@ export const galleryCategories = ['Campus', 'Classrooms', 'Sports', 'Events', 'C
 
 // shape: 'big' | 'tall' | 'wide' | 'sq'. This order fills a 4-column grid evenly (5 rows).
 export const gallery = [
-  { src: U('1509062522246-3755977927d7'), alt: 'Students in a classroom lesson', cat: 'Classrooms', shape: 'big' },
-  { src: U('1546519638-68e109498ffc'), alt: 'Basketball practice', cat: 'Sports', shape: 'sq' },
+  { src: kidsWriting, alt: 'Students writing during a classroom lesson', cat: 'Classrooms', shape: 'big' },
+  { src: sportsPhoto, alt: 'Students playing football on the school ground', cat: 'Sports', shape: 'sq' },
   { src: U('1511671782779-c97d3d27a1d4'), alt: 'Music performance', cat: 'Cultural Programs', shape: 'tall' },
-  { src: U('1497633762265-9d179a990aa6'), alt: 'Books in the library', cat: 'Campus', shape: 'sq' },
+  { src: computerLabPhoto, alt: 'The school computer lab', cat: 'Campus', shape: 'sq' },
   { src: U('1531415074968-036ba1b575da'), alt: 'Cricket on the school ground', cat: 'Sports', shape: 'tall' },
   { src: U('1492684223066-81342ee5ff30'), alt: 'Annual day celebrations', cat: 'Events', shape: 'wide' },
   { src: U('1524178232363-1fb2b075b655'), alt: 'Seminar in the school hall', cat: 'Events', shape: 'tall' },
   { src: U('1533227268428-f9ed0900fb3b'), alt: 'Festival celebration', cat: 'Celebrations', shape: 'sq' },
-  { src: U('1571260899304-425eee4c7efc'), alt: 'Students working together in class', cat: 'Classrooms', shape: 'sq' },
-  { src: U('1562774053-701939374585'), alt: 'Main campus building', cat: 'Campus', shape: 'wide' },
+  { src: studentsAtTable, alt: 'Students working together in class', cat: 'Classrooms', shape: 'sq' },
+  { src: scienceLabPhoto, alt: 'The school science laboratory', cat: 'Campus', shape: 'wide' },
   { src: U('1503095396549-807759245b35'), alt: 'Theatre performance on stage', cat: 'Cultural Programs', shape: 'sq' },
   { src: U('1523580494863-6f3031224c94'), alt: 'Graduation celebration', cat: 'Celebrations', shape: 'sq' }
 ];

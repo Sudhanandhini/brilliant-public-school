@@ -33,6 +33,39 @@ export default function Facilities() {
     el.scrollBy({ left: d * (card ? card.offsetWidth + 24 : el.clientWidth * 0.8), behavior: 'smooth' });
   };
 
+  // Auto-advance one card every few seconds, looping back to the start.
+  // Pauses while the visitor hovers or focuses the slider, and is off
+  // for anyone who prefers reduced motion.
+  const paused = useRef(false);
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    const el = track.current;
+    const pause = () => { paused.current = true; };
+    const resume = () => { paused.current = false; };
+    el.addEventListener('mouseenter', pause);
+    el.addEventListener('mouseleave', resume);
+    el.addEventListener('focusin', pause);
+    el.addEventListener('focusout', resume);
+    el.addEventListener('touchstart', pause, { passive: true });
+    el.addEventListener('touchend', resume);
+    const id = setInterval(() => {
+      if (paused.current || document.hidden) return;
+      const max = el.scrollWidth - el.clientWidth;
+      if (max <= 0) return;
+      if (el.scrollLeft >= max - 4) el.scrollTo({ left: 0, behavior: 'smooth' });
+      else move(1);
+    }, 3500);
+    return () => {
+      clearInterval(id);
+      el.removeEventListener('mouseenter', pause);
+      el.removeEventListener('mouseleave', resume);
+      el.removeEventListener('focusin', pause);
+      el.removeEventListener('focusout', resume);
+      el.removeEventListener('touchstart', pause);
+      el.removeEventListener('touchend', resume);
+    };
+  }, []);
+
   return (
     <section id="facilities" className="section bg-cream" aria-labelledby="facilities-title">
       <div className="container-xl">

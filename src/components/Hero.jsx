@@ -55,7 +55,7 @@ export default function Hero() {
 
       <dl className="hero-strip d-none d-lg-flex">
         <div><dt>Established</dt><dd>{school.established}</dd></div>
-        <div><dt>Classes</dt><dd>1 to 10</dd></div>
+        <div><dt>Classes</dt><dd>Nursery to 10</dd></div>
         <div><dt>Location</dt><dd>Hassan</dd></div>
       </dl>
 

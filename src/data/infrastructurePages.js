@@ -4,6 +4,10 @@
    replace them with the school's actual details and own photos.
    ================================================================== */
 
+import scienceLabPhoto from '../images/736925199-046f35ad-0661-4fd6-b368-50b5f26cfec3.jpeg';
+import sportsPhoto from '../images/736926110-951918d6-9f5d-41ac-9263-53fb0143d26a.jpeg';
+import computerLabPhoto from '../images/736926701-edfd653d-24d8-4ff8-96a3-fcfd4dceabc3.jpeg';
+
 const U = (id) => `https://images.unsplash.com/photo-${id}`;
 
 export const infrastructurePages = [
@@ -35,7 +39,7 @@ export const infrastructure = {
   '/infrastructure/science-lab': {
     icon: 'flask',
     intro: 'Hands-on experiments that turn science lessons into real discoveries.',
-    image: { src: U('1532094349884-543bc11b234d'), alt: 'Students doing an experiment in the science lab' },
+    image: { src: scienceLabPhoto, alt: 'The school science laboratory with workbenches and apparatus' },
     text: 'Separate, well-equipped physics, chemistry and biology laboratories allow students to perform the experiments prescribed in the syllabus and explore their own projects under the guidance of trained lab staff.',
     stats: [{ value: '3', label: 'Laboratories' }, { value: '30', label: 'Students per batch' }, { value: '100%', label: 'Practicals covered' }],
     features: [
@@ -48,7 +52,7 @@ export const infrastructure = {
   '/infrastructure/computer-lab': {
     icon: 'laptop',
     intro: 'Modern computers that prepare students for a digital world.',
-    image: { src: U('1517694712202-14dd9538aa97'), alt: 'Computer lab with student workstations' },
+    image: { src: computerLabPhoto, alt: 'The school computer lab with student workstations' },
     text: 'Our computer lab gives every student hands-on time at a computer, from basic skills in the primary classes to office tools, internet safety and introductory coding in the higher classes.',
     stats: [{ value: '40', label: 'Computers' }, { value: '1 : 1', label: 'Student to system' }, { value: 'Wi-Fi', label: 'Internet access' }],
     features: [
@@ -61,7 +65,7 @@ export const infrastructure = {
   '/infrastructure/sports': {
     icon: 'trophy',
     intro: 'Spacious grounds and trained coaches for fitness, teamwork and sporting excellence.',
-    image: { src: U('1461896836934-ffe607ba8211'), alt: 'Running track on the school sports ground' },
+    image: { src: sportsPhoto, alt: 'Students playing football on the school ground' },
     text: 'Sport is part of every student’s week. Our playground, courts and indoor games room let children try many sports, while trained physical education teachers coach teams for inter-school and district competitions.',
     stats: [{ value: '2', label: 'Acres of playground' }, { value: '10+', label: 'Sports offered' }, { value: '2', label: 'PE teachers' }],
     features: [

@@ -4,10 +4,10 @@ import Icon from '../../components/Icon';
 
 export default function SchoolTimingsPage() {
   return (
-    <StudentLifeLayout intro="School hours, the daily schedule and office timings.">
+    <StudentLifeLayout intro="School hours, remedial classes, the daily schedule and office timings.">
       <div className="row g-4">
-        {timings.schedule.map((s, i) => (
-          <div className="col-md-4" key={s.label}>
+        {[...timings.schedule, ...timings.remedial].map((s, i) => (
+          <div className="col-sm-6 col-lg-3" key={`${s.label}-${s.days}`}>
             <article className="info-card reveal" style={{ '--d': `${i * 80}ms` }}>
               <span className="feature-icon"><Icon name="clock" size={22} strokeWidth={1.3} /></span>
               <p className="eyebrow mb-1">{s.days}</p>

@@ -23,26 +23,27 @@ export const dayHighlights = [
 
 export const timings = {
   schedule: [
-    { label: 'Primary (Classes 1 – 5)', days: 'Monday – Friday', time: '8:45 AM – 3:30 PM' },
-    { label: 'Middle & Secondary (Classes 6 – 10)', days: 'Monday – Friday', time: '8:45 AM – 4:15 PM' },
-    { label: 'All classes', days: 'Saturday', time: '8:45 AM – 12:45 PM' }
+    { label: 'All Classes', days: 'Monday – Friday', time: '9:00 AM – 4:00 PM' },
+    { label: 'All Classes', days: 'Saturday', time: '9:00 AM – 12:45 PM' }
+  ],
+  remedial: [
+    { label: 'Remedial Classes', days: 'Monday – Friday', time: '4:00 PM – 5:00 PM' },
+    { label: 'Remedial Classes', days: 'Saturday', time: '12:55 PM – 1:35 PM' }
   ],
   day: [
-    { time: '8:30 AM', item: 'Students arrive; gates open' },
-    { time: '8:45 AM', item: 'Morning assembly' },
-    { time: '9:05 AM', item: 'Periods 1 – 3' },
-    { time: '11:05 AM', item: 'Short break' },
-    { time: '11:20 AM', item: 'Periods 4 – 5' },
-    { time: '12:40 PM', item: 'Lunch break' },
-    { time: '1:20 PM', item: 'Periods 6 – 8' },
-    { time: '3:30 PM', item: 'Primary dismissal' },
-    { time: '4:15 PM', item: 'Middle & Secondary dismissal' }
+    { time: '8:55 AM', item: 'Morning assembly' },
+    { time: '9:20 AM', item: 'Periods 1 – 3' },
+    { time: '11:20 AM', item: 'Short break' },
+    { time: '11:35 AM', item: 'Periods 4 – 5' },
+    { time: '1:00 PM', item: 'Lunch break' },
+    { time: '1:40 PM', item: 'Periods 6 – 8' },
+    { time: '3:50 PM', item: 'Diary period' },
+    { time: '4:00 PM', item: 'School dismissal' }
   ],
-  office: ['Monday – Friday: 8:30 AM – 4:30 PM', 'Saturday: 9:00 AM – 1:00 PM'],
+  office: ['Monday – Friday: 8:45 AM – 5:00 PM'],
   notes: [
-    'Students must reach school by 8:35 AM. Late arrivals are recorded in the late register.',
-    'Students leaving early must be collected by a parent or authorised guardian with a gate pass.',
-    'Timings may change during examinations and winter months; changes are announced in the school diary.'
+    'Students must reach school by 8:50 AM.',
+    'Timings may change during examinations; changes are announced in the school diary.'
   ]
 };
 
